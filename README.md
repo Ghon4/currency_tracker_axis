@@ -1,5 +1,6 @@
 # Currency Tracker Axis
 
+![tests](https://github.com/Ghon4/currency_tracker_axis/actions/workflows/tests.yml/badge.svg)
 Flutter app that tracks **Egyptian Pound (EGP)** exchange rates against USD, EUR, GBP, SAR, and JPY — with daily change, a 7-day chart, offline Hive cache, and connectivity-aware auto-refresh.
 
 ## Features
